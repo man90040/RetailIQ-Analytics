@@ -1,0 +1,38 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+Untitled.ipynb
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Generated databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Legacy versions
+app_v1.py
+requirements_v1.txt

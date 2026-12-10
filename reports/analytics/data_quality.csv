@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows
+Customers,8000,2,0,0
+Products,100,5,0,0
+Orders,40000,7,1593,0
+Sales,79982,11,0,0
